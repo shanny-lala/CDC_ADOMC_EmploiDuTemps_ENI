@@ -1,0 +1,145 @@
+// Prisma Schema — AutoPlan ENI
+// Conforme au §10.1 du Cahier des Charges
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ──────────────────────────────────────────────────────────────────────────────
+// Entités métier
+// ──────────────────────────────────────────────────────────────────────────────
+
+model Groupe {
+  id          String   @id @default(uuid())
+  nom         String   @db.VarChar(20)
+  niveau      String   @db.VarChar(5)   // L1, L2, L3, M1, M2
+  filiere     String?  @db.VarChar(50)
+  effectif    Int
+  semestre    Int      @default(1)
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  attributions Attribution[]
+
+  @@map("groupes")
+}
+
+model Enseignant {
+  id             String   @id @default(uuid())
+  nom            String   @db.VarChar(100)
+  prenom         String   @db.VarChar(100)
+  departement    String?  @db.VarChar(50)
+  heuresMax      Int      @default(18) @map("heures_max")
+  disponibilites Json     @default("[]")  // [{jour, heures[]}]
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  attributions Attribution[]
+
+  @@map("enseignants")
+}
+
+model Salle {
+  id          String   @id @default(uuid())
+  nom         String   @db.VarChar(30)
+  capacite    Int
+  type        String   @db.VarChar(5)   // CM, TD, TP
+  equipements Json     @default("[]")
+  disponible  Boolean  @default(true)
+
+  affectations Affectation[]
+
+  @@map("salles")
+}
+
+model Matiere {
+  id        String  @id @default(uuid())
+  nom       String  @db.VarChar(100)
+  code      String? @unique @db.VarChar(10)
+  volumeCm  Int     @default(0) @map("volume_cm")
+  volumeTd  Int     @default(0) @map("volume_td")
+  volumeTp  Int     @default(0) @map("volume_tp")
+
+  attributions Attribution[]
+
+  @@map("matieres")
+}
+
+model Attribution {
+  id           String @id @default(uuid())
+  matiereId    String @map("matiere_id")
+  groupeId     String @map("groupe_id")
+  enseignantId String @map("enseignant_id")
+  semestre     Int    @default(1)
+
+  matiere    Matiere    @relation(fields: [matiereId], references: [id])
+  groupe     Groupe     @relation(fields: [groupeId], references: [id])
+  enseignant Enseignant @relation(fields: [enseignantId], references: [id])
+
+  @@unique([matiereId, groupeId, semestre])
+  @@map("attributions")
+}
+
+// ──────────────────────────────────────────────────────────────────────────────
+// Résultats CSP
+// ──────────────────────────────────────────────────────────────────────────────
+
+model Planning {
+  id                 String   @id @default(uuid())
+  semestre           Int
+  annee              Int
+  statut             String   @db.VarChar(20)   // SOLUTION_FOUND, PARTIAL_SOLUTION, NO_SOLUTION
+  scoreQualite       Int      @default(0) @map("score_qualite")
+  tempsResolutionMs  Int      @default(0) @map("temps_resolution_ms")
+  algorithme         String?  @db.VarChar(100)
+  nbBacktracks       Int      @default(0) @map("nb_backtracks")
+  nbVariables        Int      @default(0) @map("nb_variables")
+  nbSessions         Int      @default(0) @map("nb_sessions")
+  conflits           Json     @default("[]")   // ConflitOutput[]
+  parametres         Json     @default("{}") @map("parametres")
+  createdAt          DateTime @default(now()) @map("created_at")
+
+  affectations Affectation[]
+
+  @@map("plannings")
+}
+
+model Affectation {
+  id         String @id @default(uuid())
+  planningId String @map("planning_id")
+  sessionId  String @map("session_id")   // ID de la session générée par le solveur
+  salleId    String @map("salle_id")
+  matiere    String @db.VarChar(100)
+  type       String @db.VarChar(5)       // CM, TD, TP
+  groupe     String @db.VarChar(50)
+  enseignant String @db.VarChar(100)
+  jour       String @db.VarChar(10)      // Lundi, Mardi...
+  heure      Int                         // 7, 9, 11, 14, 16
+  dureeHeures Int   @default(2) @map("duree_heures")
+
+  planning Planning @relation(fields: [planningId], references: [id], onDelete: Cascade)
+  salle    Salle    @relation(fields: [salleId], references: [id])
+
+  @@unique([planningId, sessionId])
+  @@map("affectations")
+}
+
+// ──────────────────────────────────────────────────────────────────────────────
+// Utilisateurs (auth)
+// ──────────────────────────────────────────────────────────────────────────────
+
+model Utilisateur {
+  id        String   @id @default(uuid())
+  email     String   @unique @db.VarChar(255)
+  password  String   @db.VarChar(255)   // bcrypt hash
+  role      String   @db.VarChar(15)    // admin, enseignant, etudiant
+  refId     String?  @map("ref_id")     // enseignantId ou groupeId
+  nom       String?  @db.VarChar(100)
+  prenom    String?  @db.VarChar(100)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("utilisateurs")
+}

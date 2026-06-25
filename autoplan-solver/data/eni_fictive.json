@@ -1,0 +1,1699 @@
+{
+  "semestre": 1,
+  "annee": 2026,
+  "groupes": [
+    {
+      "id": "g1",
+      "nom": "IG G1",
+      "niveau": "L1",
+      "filiere": "IG",
+      "effectif": 58,
+      "semestre": 1
+    },
+    {
+      "id": "g2",
+      "nom": "IG G2",
+      "niveau": "L1",
+      "filiere": "IG",
+      "effectif": 60,
+      "semestre": 1
+    },
+    {
+      "id": "g3",
+      "nom": "SR G1",
+      "niveau": "L1",
+      "filiere": "SR",
+      "effectif": 35,
+      "semestre": 1
+    },
+    {
+      "id": "g4",
+      "nom": "SR G2",
+      "niveau": "L1",
+      "filiere": "SR",
+      "effectif": 28,
+      "semestre": 1
+    },
+    {
+      "id": "g5",
+      "nom": "GB G1",
+      "niveau": "L1",
+      "filiere": "GB",
+      "effectif": 56,
+      "semestre": 1
+    },
+    {
+      "id": "g6",
+      "nom": "GB G2",
+      "niveau": "L1",
+      "filiere": "GB",
+      "effectif": 57,
+      "semestre": 1
+    },
+    {
+      "id": "g7",
+      "nom": "ASI M1",
+      "niveau": "M1",
+      "filiere": "ASI",
+      "effectif": 47,
+      "semestre": 1
+    },
+    {
+      "id": "g8",
+      "nom": "ASI M2",
+      "niveau": "M2",
+      "filiere": "ASI",
+      "effectif": 51,
+      "semestre": 1
+    },
+    {
+      "id": "g9",
+      "nom": "MDI",
+      "niveau": "M1",
+      "filiere": "MDI",
+      "effectif": 46,
+      "semestre": 1
+    },
+    {
+      "id": "g10",
+      "nom": "M1 IA",
+      "niveau": "M1",
+      "filiere": "IA",
+      "effectif": 60,
+      "semestre": 1
+    },
+    {
+      "id": "g11",
+      "nom": "M2 IA",
+      "niveau": "M2",
+      "filiere": "IA",
+      "effectif": 37,
+      "semestre": 1
+    }
+  ],
+  "enseignants": [
+    {
+      "id": "e1",
+      "nom": "MAHATODY",
+      "prenom": "Thomas",
+      "departement": "Docteur HDR",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "nom": "RABETAFIKA",
+      "prenom": "Louis Haja",
+      "departement": "Maître de Conférences",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "nom": "RALAIVAO",
+      "prenom": "Jean Christian",
+      "departement": "Assistant GB",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "nom": "SIAKA",
+      "prenom": "",
+      "departement": "Assistant SR",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "nom": "GILANTE",
+      "prenom": "Gesazafy",
+      "departement": "Assistant IG",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "nom": "RAKOTOASIMBAHOAKA",
+      "prenom": "Antsa Cyprienna",
+      "departement": "Docteur",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "nom": "TAREHY",
+      "prenom": "Brice Evrard",
+      "departement": "Docteur",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "nom": "RANDRIANOMENJANAHARY",
+      "prenom": "Ferdinand",
+      "departement": "Assistant",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "nom": "RAZAFIMAHATRATRA",
+      "prenom": "Hajarisena",
+      "departement": "Docteur",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "nom": "RATOVONDRAHONA",
+      "prenom": "Josué",
+      "departement": "Doctorant",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "nom": "DIMBISOA",
+      "prenom": "William Germain",
+      "departement": "Docteur",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e12",
+      "nom": "RAZAFINDRAIBE",
+      "prenom": "Marolahy Alix",
+      "departement": "Doctorant",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "nom": "RATIANANTITRA",
+      "prenom": "Volatiana Marielle",
+      "departement": "Docteur",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "nom": "RAZAFINDRAMONJA",
+      "prenom": "Clément Aubert",
+      "departement": "Assistant",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e15",
+      "nom": "RAKOTOASIMBAHOAKA",
+      "prenom": "Cyprien Robert",
+      "departement": "Maître de Conférences",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e16",
+      "nom": "RAFAMANTANANTSOA",
+      "prenom": "Fontaine",
+      "departement": "Professeur",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e17",
+      "nom": "RAZAFINDRANDRIATSIMANIRY",
+      "prenom": "Marie Dieudonné Michel",
+      "departement": "Maître de Conférences",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e18",
+      "nom": "RAMAMONJISOA",
+      "prenom": "Bertin Olivier",
+      "departement": "Professeur Titulaire",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e19",
+      "nom": "RATIARISON",
+      "prenom": "Venot",
+      "departement": "Maître de Conférences",
+      "heures_max": 20,
+      "disponibilites": [
+        {
+          "jour": "Lundi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mardi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Mercredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Jeudi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        },
+        {
+          "jour": "Vendredi",
+          "heures": [
+            7,
+            9,
+            11,
+            14,
+            16
+          ]
+        }
+      ]
+    }
+  ],
+  "salles": [
+    {
+      "id": "s1",
+      "nom": "001",
+      "capacite": 50,
+      "type": "CM",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s2",
+      "nom": "007",
+      "capacite": 50,
+      "type": "TD",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s3",
+      "nom": "008",
+      "capacite": 50,
+      "type": "TP",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s4",
+      "nom": "012",
+      "capacite": 50,
+      "type": "TD",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s5",
+      "nom": "102",
+      "capacite": 50,
+      "type": "CM",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s6",
+      "nom": "106",
+      "capacite": 50,
+      "type": "TP",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s7",
+      "nom": "112",
+      "capacite": 50,
+      "type": "CM",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s8",
+      "nom": "210",
+      "capacite": 50,
+      "type": "CM",
+      "equipements": [
+        "projecteur",
+        "tableau"
+      ],
+      "disponible": true
+    }
+  ],
+  "matieres": [
+    {
+      "id": "m1",
+      "nom": "Algorithmique",
+      "code": "ALGO",
+      "volume_cm": 4,
+      "volume_td": 4,
+      "volume_tp": 2
+    },
+    {
+      "id": "m2",
+      "nom": "Base de données",
+      "code": "BDD",
+      "volume_cm": 4,
+      "volume_td": 2,
+      "volume_tp": 4
+    },
+    {
+      "id": "m3",
+      "nom": "Réseaux informatiques",
+      "code": "RES",
+      "volume_cm": 4,
+      "volume_td": 2,
+      "volume_tp": 2
+    },
+    {
+      "id": "m4",
+      "nom": "Mathématiques",
+      "code": "MATH",
+      "volume_cm": 4,
+      "volume_td": 4,
+      "volume_tp": 0
+    },
+    {
+      "id": "m5",
+      "nom": "Programmation Objet",
+      "code": "POO",
+      "volume_cm": 2,
+      "volume_td": 2,
+      "volume_tp": 4
+    },
+    {
+      "id": "m6",
+      "nom": "Systèmes d'exploitation",
+      "code": "SE",
+      "volume_cm": 4,
+      "volume_td": 2,
+      "volume_tp": 2
+    },
+    {
+      "id": "m7",
+      "nom": "Architecture",
+      "code": "ARCHI",
+      "volume_cm": 4,
+      "volume_td": 2,
+      "volume_tp": 0
+    },
+    {
+      "id": "m8",
+      "nom": "Génie logiciel",
+      "code": "GL",
+      "volume_cm": 4,
+      "volume_td": 2,
+      "volume_tp": 2
+    },
+    {
+      "id": "m9",
+      "nom": "Intelligence artif.",
+      "code": "IA",
+      "volume_cm": 4,
+      "volume_td": 2,
+      "volume_tp": 2
+    },
+    {
+      "id": "m10",
+      "nom": "Développement web",
+      "code": "WEB",
+      "volume_cm": 2,
+      "volume_td": 2,
+      "volume_tp": 4
+    }
+  ],
+  "attributions": [
+    {
+      "id": "a1",
+      "matiere_id": "m7",
+      "groupe_id": "g1",
+      "enseignant_id": "e4",
+      "semestre": 1
+    },
+    {
+      "id": "a2",
+      "matiere_id": "m6",
+      "groupe_id": "g1",
+      "enseignant_id": "e4",
+      "semestre": 1
+    },
+    {
+      "id": "a3",
+      "matiere_id": "m1",
+      "groupe_id": "g1",
+      "enseignant_id": "e3",
+      "semestre": 1
+    },
+    {
+      "id": "a4",
+      "matiere_id": "m10",
+      "groupe_id": "g1",
+      "enseignant_id": "e11",
+      "semestre": 1
+    },
+    {
+      "id": "a5",
+      "matiere_id": "m4",
+      "groupe_id": "g2",
+      "enseignant_id": "e16",
+      "semestre": 1
+    },
+    {
+      "id": "a6",
+      "matiere_id": "m8",
+      "groupe_id": "g2",
+      "enseignant_id": "e7",
+      "semestre": 1
+    },
+    {
+      "id": "a7",
+      "matiere_id": "m3",
+      "groupe_id": "g2",
+      "enseignant_id": "e1",
+      "semestre": 1
+    },
+    {
+      "id": "a8",
+      "matiere_id": "m2",
+      "groupe_id": "g2",
+      "enseignant_id": "e14",
+      "semestre": 1
+    },
+    {
+      "id": "a9",
+      "matiere_id": "m5",
+      "groupe_id": "g3",
+      "enseignant_id": "e11",
+      "semestre": 1
+    },
+    {
+      "id": "a10",
+      "matiere_id": "m2",
+      "groupe_id": "g3",
+      "enseignant_id": "e16",
+      "semestre": 1
+    },
+    {
+      "id": "a11",
+      "matiere_id": "m7",
+      "groupe_id": "g3",
+      "enseignant_id": "e4",
+      "semestre": 1
+    },
+    {
+      "id": "a12",
+      "matiere_id": "m1",
+      "groupe_id": "g3",
+      "enseignant_id": "e16",
+      "semestre": 1
+    },
+    {
+      "id": "a13",
+      "matiere_id": "m3",
+      "groupe_id": "g4",
+      "enseignant_id": "e16",
+      "semestre": 1
+    },
+    {
+      "id": "a14",
+      "matiere_id": "m9",
+      "groupe_id": "g4",
+      "enseignant_id": "e3",
+      "semestre": 1
+    },
+    {
+      "id": "a15",
+      "matiere_id": "m6",
+      "groupe_id": "g4",
+      "enseignant_id": "e1",
+      "semestre": 1
+    },
+    {
+      "id": "a16",
+      "matiere_id": "m8",
+      "groupe_id": "g4",
+      "enseignant_id": "e10",
+      "semestre": 1
+    },
+    {
+      "id": "a17",
+      "matiere_id": "m2",
+      "groupe_id": "g5",
+      "enseignant_id": "e1",
+      "semestre": 1
+    },
+    {
+      "id": "a18",
+      "matiere_id": "m10",
+      "groupe_id": "g5",
+      "enseignant_id": "e13",
+      "semestre": 1
+    },
+    {
+      "id": "a19",
+      "matiere_id": "m4",
+      "groupe_id": "g5",
+      "enseignant_id": "e15",
+      "semestre": 1
+    },
+    {
+      "id": "a20",
+      "matiere_id": "m9",
+      "groupe_id": "g5",
+      "enseignant_id": "e16",
+      "semestre": 1
+    },
+    {
+      "id": "a21",
+      "matiere_id": "m10",
+      "groupe_id": "g6",
+      "enseignant_id": "e9",
+      "semestre": 1
+    },
+    {
+      "id": "a22",
+      "matiere_id": "m1",
+      "groupe_id": "g6",
+      "enseignant_id": "e9",
+      "semestre": 1
+    },
+    {
+      "id": "a23",
+      "matiere_id": "m9",
+      "groupe_id": "g6",
+      "enseignant_id": "e14",
+      "semestre": 1
+    },
+    {
+      "id": "a24",
+      "matiere_id": "m6",
+      "groupe_id": "g6",
+      "enseignant_id": "e10",
+      "semestre": 1
+    },
+    {
+      "id": "a25",
+      "matiere_id": "m8",
+      "groupe_id": "g7",
+      "enseignant_id": "e11",
+      "semestre": 1
+    },
+    {
+      "id": "a26",
+      "matiere_id": "m3",
+      "groupe_id": "g7",
+      "enseignant_id": "e6",
+      "semestre": 1
+    },
+    {
+      "id": "a27",
+      "matiere_id": "m5",
+      "groupe_id": "g7",
+      "enseignant_id": "e19",
+      "semestre": 1
+    },
+    {
+      "id": "a28",
+      "matiere_id": "m1",
+      "groupe_id": "g7",
+      "enseignant_id": "e8",
+      "semestre": 1
+    },
+    {
+      "id": "a29",
+      "matiere_id": "m2",
+      "groupe_id": "g8",
+      "enseignant_id": "e11",
+      "semestre": 1
+    },
+    {
+      "id": "a30",
+      "matiere_id": "m7",
+      "groupe_id": "g8",
+      "enseignant_id": "e11",
+      "semestre": 1
+    },
+    {
+      "id": "a31",
+      "matiere_id": "m8",
+      "groupe_id": "g8",
+      "enseignant_id": "e15",
+      "semestre": 1
+    },
+    {
+      "id": "a32",
+      "matiere_id": "m4",
+      "groupe_id": "g8",
+      "enseignant_id": "e13",
+      "semestre": 1
+    },
+    {
+      "id": "a33",
+      "matiere_id": "m3",
+      "groupe_id": "g9",
+      "enseignant_id": "e15",
+      "semestre": 1
+    },
+    {
+      "id": "a34",
+      "matiere_id": "m9",
+      "groupe_id": "g9",
+      "enseignant_id": "e2",
+      "semestre": 1
+    },
+    {
+      "id": "a35",
+      "matiere_id": "m1",
+      "groupe_id": "g9",
+      "enseignant_id": "e11",
+      "semestre": 1
+    },
+    {
+      "id": "a36",
+      "matiere_id": "m6",
+      "groupe_id": "g9",
+      "enseignant_id": "e12",
+      "semestre": 1
+    },
+    {
+      "id": "a37",
+      "matiere_id": "m2",
+      "groupe_id": "g10",
+      "enseignant_id": "e19",
+      "semestre": 1
+    },
+    {
+      "id": "a38",
+      "matiere_id": "m9",
+      "groupe_id": "g10",
+      "enseignant_id": "e10",
+      "semestre": 1
+    },
+    {
+      "id": "a39",
+      "matiere_id": "m8",
+      "groupe_id": "g10",
+      "enseignant_id": "e8",
+      "semestre": 1
+    },
+    {
+      "id": "a40",
+      "matiere_id": "m3",
+      "groupe_id": "g10",
+      "enseignant_id": "e13",
+      "semestre": 1
+    },
+    {
+      "id": "a41",
+      "matiere_id": "m6",
+      "groupe_id": "g11",
+      "enseignant_id": "e8",
+      "semestre": 1
+    },
+    {
+      "id": "a42",
+      "matiere_id": "m1",
+      "groupe_id": "g11",
+      "enseignant_id": "e9",
+      "semestre": 1
+    },
+    {
+      "id": "a43",
+      "matiere_id": "m5",
+      "groupe_id": "g11",
+      "enseignant_id": "e14",
+      "semestre": 1
+    },
+    {
+      "id": "a44",
+      "matiere_id": "m7",
+      "groupe_id": "g11",
+      "enseignant_id": "e1",
+      "semestre": 1
+    }
+  ]
+}
